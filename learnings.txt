@@ -1,0 +1,17 @@
+.search input {
+  flex: 1;
+}
+means the input will take up the remaining available space inside its flex container.
+
+
+
+Light rain shower
+Overcast
+Partly Cloudy
+Clear
+Moderate rain
+Patchy rain nearby
+Sunny
+Mist         
+
+ document.querySelector(".weather").style.display="block";
